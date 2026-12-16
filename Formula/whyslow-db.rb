@@ -3,8 +3,8 @@ class WhyslowDb < Formula
 
   desc "Reconstruct PostgreSQL incidents and evaluate agent safety"
   homepage "https://github.com/kraftaa/whyslow"
-  url "https://github.com/kraftaa/whyslow/releases/download/v0.5.2/whyslow_db-0.5.2.tar.gz"
-  sha256 "bfeb02d4d45288d033eef2a33e154bd4f11cae818608ee1cf73110f82838bb90"
+  url "https://github.com/kraftaa/whyslow/releases/download/v0.6.1/whyslow_db-0.6.1.tar.gz"
+  sha256 "06f9aeceb79b4e2784a912dcc5f42dbb5d3c003de43ccd9981c072381e7effd5"
   license "MIT"
 
   depends_on "libpq"
